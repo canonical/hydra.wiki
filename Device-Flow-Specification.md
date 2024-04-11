@@ -281,7 +281,9 @@ This check constraint validates the state of the flow. The different states of t
 * `DEVICE_USED`
 * `DEVICE_ERROR`
 
-This will cause the database to re-validate the whole table, which in large deployments may cause downtime. We could use directives like the postgres `NOT VALID` to make the migration a non-blocking operation, but it would require further actions by the db admins (like validating the constraint asynchronously). Since most of the states are never persisted in the database, we have decided not to alter this constraint and introduce the new flow states only on the service layer. We are going to add the following columns:
+This will cause the database to re-validate the whole table, which in large deployments may cause downtime. We could use directives like the postgres `NOT VALID` to make the migration a non-blocking operation, but it would require further actions by the db admins (like validating the constraint asynchronously). Since most of the states are never persisted in the database, we have decided not to alter this constraint and introduce the new flow states only on the service layer. 
+
+We are going to add the following columns:
 | column | type | length |
 |---|---|---|
 | device_challenge_id | character varying | 255 |
