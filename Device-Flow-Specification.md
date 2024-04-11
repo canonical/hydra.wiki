@@ -1,6 +1,6 @@
 # Abstract
 
-Ory Hydra, the Oauth2/OIDC server used on the Canonical Identity Platform, does not support the device grant. The device grant is required to authenticate on machines that do not support opening a browser (e.g. a VM CLI) or when it is not easy for the user to type (e.g. a TV). In this document we are going to describe the implementation of the device flow on Hydra.
+Ory Hydra does not support the device grant. The device grant is required to authenticate on machines that do not support opening a browser (e.g. a VM CLI) or when it is not easy for the user to type (e.g. a TV). In this document we are going to describe the implementation of the device flow on Hydra.
 
 
 # Rationale
@@ -391,7 +391,7 @@ The current login flow implementation is designed to minimize the number of data
 
 
 
-1. A flow is initialized when the user visits the authorization endpoint and returned to the user as a login_challenge
+1. A flow is initialized when the user visits the authorization endpoint and returned to the user as a `login_challenge`
 2. The `login_challenge` is exchanged with a `login_verifier`
 3. A `consent_challenge` is created from the `login_verifier` when the user visits the authorization endpoint again (with the `login_verifier` in the query params)
 4. Finally the `consent_challenge` is exchanged with a `consent_verifier`
