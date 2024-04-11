@@ -1,1 +1,1 @@
-Welcome to the hydra wiki!
+This is repository is forked from https://github.com/ory/hydra/. The reason for forking the ory repository is to implement the device flow, as described in [RFC 8628](https://datatracker.ietf.org/doc/html/rfc8628).
