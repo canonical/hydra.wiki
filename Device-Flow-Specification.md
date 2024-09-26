@@ -382,8 +382,7 @@ In the first version we are going to implement polling rate limiting using a mem
 
 ### User device consent
 
-TBD (the user must give consent for the device that sent him there, perhaps we need to have an endpoint that the UI can use to exchange the `device_verifier` with some information about the flow, see [RFC8628 section-5.4](https://datatracker.ietf.org/doc/html/rfc8628#section-5.4))
-
+The response of the `GetConsentRequest` API, will be updated to include the `DeviceChallenge`. This will be enough to signify to the consent UI that this is a device flow and that it need to behave accordingly.
 
 ## Appendix
 
