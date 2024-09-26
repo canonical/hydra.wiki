@@ -360,8 +360,7 @@ This page should instruct the user to enter the user_code that was shown to them
 The user will be redirected to this page/endpoint after they have completed the device/login/consent flow. The following query parameters will be present in the URL:
 
 
-
-* TBD
+* `client_id`: the client_id of the client that initiated the flow
 
 This page should tell the user that they have successfully logged in with the device that initiated the flow.
 
