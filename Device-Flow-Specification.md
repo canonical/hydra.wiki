@@ -167,6 +167,7 @@ CREATE TABLE IF NOT EXISTS hydra_oauth2_device_code (
     requested_audience TEXT         NULL DEFAULT '',
     granted_audience   TEXT         NULL DEFAULT '',
     challenge_id       VARCHAR(40)  NULL,
+    expires_at         TIMESTAMP    NULL,
     nid                UUID         NULL,
 
     FOREIGN KEY (client_id, nid) REFERENCES hydra_client(id, nid) ON DELETE CASCADE,
@@ -202,6 +203,7 @@ CREATE TABLE IF NOT EXISTS hydra_oauth2_user_code (
     requested_audience TEXT         NULL DEFAULT '',
     granted_audience   TEXT         NULL DEFAULT '',
     challenge_id       VARCHAR(40)  NULL,
+    expires_at         TIMESTAMP    NULL,
     nid                UUID         NULL,
 
     FOREIGN KEY (client_id, nid) REFERENCES hydra_client(id, nid) ON DELETE CASCADE,
